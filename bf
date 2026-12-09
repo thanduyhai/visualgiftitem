@@ -457,15 +457,7 @@ if not (function(S)
 
 
 
-	-- ---------- the session check ----------
 
-	if type(S) ~= "string" or #S < 8 or #S > 4096 then
-
-		say("Hãy chạy script bằng loader LUCORE HUB (thiếu phiên).")
-
-		return false
-
-	end
 
 	local req = (syn and syn.request) or (http and http.request) or http_request or request
 
